@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE bookstore SYSTEM "books.dtd">
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+
+<bookstore xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:noNamespaceSchemaLocation="books.xsd">
+
+	<book>
+		<title>Pathaan Returns</title>
+		<author>Salman Khan</author>
+		<isbn>9781234567890</isbn>
+		<publisher>Bollywood Books Pvt Ltd</publisher>
+		<edition>3</edition>
+		<price>350</price>
+	</book>
+
+	<book>
+		<title>Kaho Na Pyaar Hai Again</title>
+		<author>Hrithik Roshan</author>
+		<isbn>9780987654321</isbn>
+		<publisher>Roshan Publications</publisher>
+		<edition>1</edition>
+		<price>299</price>
+	</book>
+
+	<book>
+		<title>Dilwale Part 2</title>
+		<author>Shah Rukh Khan</author>
+		<isbn>9781122334455</isbn>
+		<publisher>SRK Enterprises</publisher>
+		<edition>2</edition>
+		<price>499</price>
+	</book>
+
+	<book>
+		<title>Pushpa The Rise of Books</title>
+		<author>Allu Arjun</author>
+		<isbn>9785566778899</isbn>
+		<publisher>South Star Publications</publisher>
+		<edition>1</edition>
+		<price>199</price>
+	</book>
+
+</bookstore>
